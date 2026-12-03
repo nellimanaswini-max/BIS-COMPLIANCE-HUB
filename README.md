@@ -1,340 +1,302 @@
-# BISConnect Compliance Hub
-
-Build a modern, professional, fully functional web application called "BISConnect – Indian Standards & Compliance Assistant".
-
-1. Project Overview
-
-The purpose of this application is to help industries, MSMEs, startups, importers, and consumers easily identify the correct Indian Standards (BIS) applicable to their products.
-
-Users should be able to search for products and obtain relevant information about:
-
-Applicable Indian Standards (IS).
-
-Product testing requirements.
-
-BIS certification procedures.
-
-Required documentation.
-
-BIS-recognized testing laboratories.
-
-The application should solve the problem of scattered BIS information by bringing important compliance information together in one centralized platform.
-
-2. Design and User Interface
-
-Create an attractive, modern, clean and professional dashboard.
-
-Design requirements:
-
-Use navy blue, white and light blue as the primary colors.
-
-Use a clean and modern dashboard layout.
-
-Add attractive icons for each module.
-
-Use smooth transitions and subtle hover animations.
-
-Make the application responsive for desktop, tablet and mobile.
-
-Use professional typography.
-
-Include the BISConnect logo and application name.
-
-The interface should look like a real government-oriented technology platform.
-
-3. Home Page
-
-Create a landing page containing:
-
-BISConnect logo and navigation bar.
-
-Main heading: "Simplifying Indian Standards Compliance".
-
-Subtitle: "Find the right BIS standards, testing requirements, certification guidance and recognized laboratories – all in one place."
-
-A prominent product search bar.
-
-A Search button.
-
-Popular product categories.
-
-A section explaining how the platform works.
-
-A section highlighting key features.
-
-Include popular categories such as:
-
-Electrical Appliances
-
-Electronics
-
-Food Products
-
-Construction Materials
-
-Toys
-
-Automotive Products
-
-Household Products
-
-Personal Protective Equipment
-
-4. Product Search Module
-
-Create a functional product search system.
-
-Users should be able to:
-
-Enter a product name.
-
-Search by product category.
-
-Select from suggested products.
-
-View matching product information.
-
-Include sample products such as:
-
-Electric Fans
-
-Helmets
-
-Cement
-
-Pressure Cookers
-
-Toys
-
-Packaged Drinking Water
-
-LED Lamps
-
-Electrical Cables
-
-When the user searches for a product, display a detailed result page with the following information:
-
-Product name.
-
-Product category.
-
-Applicable Indian Standard number.
-
-Standard title.
-
-Standard description.
-
-Certification applicability/status.
-
-Testing requirements.
-
-Required documentation.
-
-Relevant laboratory information.
-
-Use clearly marked sample/demo data for prototype records. Do not invent or present unverified standards, certification requirements, or laboratory recognition as official facts. Include a source/reference field for every standards record and indicate when information needs official verification.
-
-5. BIS Standards Module
-
-Create a dedicated page called "Explore BIS Standards".
-
-Include:
-
-Search by IS number.
-
-Search by standard title.
-
-Filter by product category.
-
-Standard details.
-
-Applicable product descriptions.
-
-Standard status and last-updated information, where available.
-
-Link to official BIS references.
-
-Display results in attractive cards or tables.
-
-6. Testing Requirements Module
-
-Create a page called "Testing Requirements".
-
-Display relevant testing information for the selected product.
-
-Include:
-
-Type of test.
-
-Purpose of the test.
-
-Testing parameters.
-
-Applicable standard reference.
-
-Testing procedure overview.
-
-Use simple language so that even non-technical users can understand the requirements.
-
-7. Certification Guidance Module
-
-Create a page called "Certification Assistant".
-
-Provide a step-by-step certification guidance interface:
-
-Step 1: Identify the product.
-
-Step 2: Identify the applicable Indian Standard.
-
-Step 3: Check whether certification is mandatory or voluntary.
-
-Step 4: Understand applicable testing requirements.
-
-Step 5: Identify the required documents.
-
-Step 6: Review the application and certification process.
-
-Include a progress tracker and a checklist of required documents.
-
-Clearly distinguish general guidance from official BIS decisions.
-
-8. Laboratory Finder Module
-
-Create a page called "Find Testing Laboratories".
-
-Include:
-
-Search by product category.
-
-Search by city or state.
-
-Laboratory name.
-
-Address.
-
-Contact details, if verified.
-
-Testing capabilities.
-
-Recognition/accreditation information.
-
-Official reference link.
-
-Use clearly identified demo laboratory records until verified data is available. Never falsely label a laboratory as BIS-recognized.
-
-9. Document Checklist
-
-Create an interactive checklist.
-
-Possible document categories:
-
-Product specifications.
-
-Manufacturing details.
-
-Business registration documents.
-
-Test reports, where applicable.
-
-Quality control information.
-
-Application-related documents.
-
-Allow users to mark documents as completed and display the completion percentage.
-
-Mention that the exact document requirements depend on the applicable certification scheme.
-
-10. Dashboard
-
-Create a dashboard with:
-
-Total standards in the demo database.
-
-Total product categories.
-
-Recently searched products.
-
-Quick access to all modules.
-
-Recently viewed standards.
-
-Popular searches.
-
-Use sample data and label demo statistics appropriately.
-
-11. Additional Features
-
-Implement:
-
-Search history.
-
-Product comparison.
-
-Save/bookmark standards.
-
-Downloadable compliance summary in PDF format.
-
-Clear navigation between modules.
-
-Helpful error messages when no matching product is found.
-
-A feedback section.
-
-12. Technical Requirements
-
-Build using React and TypeScript.
-
-Use Tailwind CSS for styling.
-
-Use reusable components.
-
-Use Lucide icons.
-
-Use Supabase for database integration if configured.
-
-If Supabase is not configured, use realistic local demo data.
-
-Ensure search, filters, navigation, checklists and buttons work.
-
-Avoid empty pages and non-functional buttons.
-
-Make the prototype usable without requiring login.
-
-13. Important Disclaimer
-
-Display this disclaimer in the footer:
-
-"This platform is an informational assistance tool and is not an official BIS portal. Users must verify the latest standards, compulsory certification requirements, testing procedures and recognized laboratory details through official BIS sources before making compliance decisions."
-
-14. Final Expected Result
-
-Build a complete, polished and interactive prototype rather than just a static landing page.
-
-The application should demonstrate the complete journey:
-
-Product Search → BIS Standard Identification → Testing Requirements → Certification Guidance → Document Checklist → Laboratory Finder.
-
-Make the application visually impressive, easy to navigate, and suitable for a B.Tech first-year micro-project presentation and live demonstration.
-
-Application name: BISConnect – Indian Standards & Compliance Assistant.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7e795b7b-96a7-5212-8ff0-a30a543e38fe).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+# BISConnect – Indian Standards & Compliance Assistant
+
+A web application that helps industries, MSMEs, startups, importers and consumers identify the correct Indian Standards (BIS) applicable to their products, understand testing requirements, navigate certification procedures and locate testing laboratories.
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Technology Stack](#technology-stack)
+- [Features](#features)
+- [Project Structure](#project-structure)
+- [Database Schema](#database-schema)
+- [Getting Started](#getting-started)
+- [Environment Variables](#environment-variables)
+- [Running Migrations](#running-migrations)
+- [Pages and Modules](#pages-and-modules)
+- [Data and Verification Policy](#data-and-verification-policy)
+- [Development Scripts](#development-scripts)
+- [Disclaimer](#disclaimer)
+
+---
+
+## Overview
+
+BISConnect solves the problem of scattered BIS compliance information by bringing it together in one place. Users can search for a product, find the applicable Indian Standard (IS), understand testing requirements in plain language, follow step-by-step certification guidance and locate relevant testing laboratories.
+
+The application was originally prototyped using [Lovable](https://lovable.dev) and subsequently extended through four development phases:
+
+| Phase | Scope |
+|---|---|
+| Phase 1 | Frontend inspection and local dev environment setup |
+| Phase 2 | Supabase PostgreSQL database design and schema |
+| Phase 3 | Verified BIS reference data collection and insertion |
+| Phase 4 | Full frontend–Supabase integration across all pages |
+
+---
+
+## Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend framework | React 19 + TypeScript |
+| Routing & SSR | TanStack Start (TanStack Router v1) |
+| Styling | Tailwind CSS v4 |
+| UI components | shadcn/ui + Radix UI primitives |
+| Icons | Lucide React |
+| Data fetching | TanStack Query v5 |
+| Backend / database | Supabase (PostgreSQL) |
+| PDF export | jsPDF |
+| Build tool | Vite 8 |
+| Package manager | npm (bun.lock present but Bun optional) |
+
+---
+
+## Features
+
+- **Product Search** — full-text search across product names, aliases, IS numbers and standard titles; category filter; autocomplete suggestions
+- **BIS Standards** — browse and filter all standards; IS number with revision year; verified/unverified badge; official BIS Product Manual links
+- **Testing Requirements** — per-product test cards with test name, purpose, parameters and procedure; sourced from `testing_requirements` table
+- **Certification Guidance** — 6-step assistant; mandatory/voluntary status from `certification_requirements`; application process text; QCO source links
+- **Document Checklist** — interactive checklist from `required_documents` table; mandatory/optional labels; progress bar; localStorage tick state
+- **Laboratory Finder** — filter by category, city/state or name; demo badge while real LIMS data is pending; links to official BIS LIMS portal
+- **Product Comparison** — side-by-side comparison of standard, certification, tests and status for any two products
+- **Bookmarks** — save/remove standards; localStorage for unauthenticated users; `bookmarks` DB table wired and RLS-protected for authenticated users
+- **Dashboard** — live database counts (products, verified standards, tests, labs) via parallel Supabase count queries
+- **PDF Export** — downloadable compliance summary including standard, certification, tests and document checklist
+- **Feedback** — form writes directly to Supabase `feedback` table via a TanStack Start server function
+
+---
+
+## Project Structure
+
+```
+bisconnect-compliance-hub/
+├── drizzle/
+│   ├── migrations/
+│   │   ├── 0000_create_feedback.sql       # Feedback table (Phase 1)
+│   │   ├── 0001_create_core_tables.sql    # 9 reference tables (Phase 2)
+│   │   ├── 0002_indexes_and_rls.sql       # Indexes + RLS policies (Phase 2)
+│   │   ├── 0003_seed_demo_data.sql        # Demo seed rows (Phase 2)
+│   │   ├── 0004_phase3_improvements.sql   # verification_status columns + standard_laboratories (Phase 3)
+│   │   └── 0005_verified_bis_data.sql     # Verified BIS data: 44 tests, 11 cert records, 17 docs (Phase 3)
+│   └── schema.ts
+├── scripts/                               # Node.js DB verification scripts
+│   ├── check-db.mjs
+│   ├── verify-db.mjs
+│   ├── test-search-standards.mjs
+│   ├── test-testing-cert-docs.mjs
+│   └── test-labs-compare-dashboard.mjs
+├── src/
+│   ├── components/
+│   │   ├── badges.tsx                     # RecordBadge, VerifiedBadge, VerifyBadge, VerifiedStatBadge
+│   │   ├── bookmark-button.tsx
+│   │   ├── doc-checklist.tsx              # DB-backed checklist with static fallback
+│   │   ├── download-summary-button.tsx
+│   │   ├── product-card.tsx
+│   │   ├── product-picker.tsx
+│   │   ├── product-search.tsx
+│   │   ├── site-header.tsx
+│   │   ├── site-footer.tsx
+│   │   └── ui/                            # shadcn/ui components
+│   ├── data/
+│   │   └── bis.ts                         # Static fallback data + type definitions
+│   ├── integrations/
+│   │   └── supabase/
+│   │       ├── client.ts                  # Browser Supabase client
+│   │       ├── client.server.ts           # Server-side admin client
+│   │       ├── types.ts                   # Generated table types (all 9 tables)
+│   │       └── auth-*.ts                  # Auth middleware and attacher
+│   ├── lib/
+│   │   ├── api-adapters.ts                # Supabase row → Product/Lab/Standard converters
+│   │   ├── api.ts                         # Legacy Express API client (kept for VITE_API_URL fallback)
+│   │   ├── app-store.ts                   # localStorage state (history, bookmarks, checklist)
+│   │   ├── bis-queries.ts                 # All React Query hooks: useBisData, useCertificationReqs,
+│   │   │                                  #   useDocumentItems, useDbStats, useDbBookmarks
+│   │   ├── compliance-pdf.ts              # PDF generation
+│   │   ├── feedback.functions.ts          # TanStack Start server function for feedback
+│   │   └── search.ts                      # In-memory search over products array
+│   └── routes/
+│       ├── __root.tsx
+│       ├── index.tsx                      # Home / landing page
+│       ├── dashboard.tsx
+│       ├── search.tsx
+│       ├── standards.tsx
+│       ├── testing.tsx
+│       ├── certification.tsx
+│       ├── checklist.tsx
+│       ├── labs.tsx
+│       ├── compare.tsx
+│       ├── feedback.tsx
+│       └── products.$productId.tsx
+├── .env.example                           # Required environment variable names
+├── .env                                   # Local secrets — never committed
+└── vite.config.ts
+```
+
+---
+
+## Database Schema
+
+Ten tables in Supabase PostgreSQL public schema:
+
+| Table | Purpose | Rows (current) |
+|---|---|---|
+| `products` | One row per product tracked | 11 |
+| `bis_standards` | Indian Standards linked to products | 11 |
+| `testing_requirements` | Individual tests per standard | 44 |
+| `certification_requirements` | Certification pathway per standard | 11 |
+| `required_documents` | Documents needed per certification | 17 |
+| `laboratories` | Testing laboratory records | 8 (demo) |
+| `laboratory_categories` | Lab ↔ product category join | 14 |
+| `standard_laboratories` | Standard ↔ lab join (Phase 4+) | 0 (ready) |
+| `bookmarks` | Per-user saved standards (requires auth) | — |
+| `search_history` | Per-user search log (requires auth) | — |
+| `feedback` | User feedback form submissions | — |
+
+**Row Level Security** is enabled on all tables:
+- Reference tables (`products`, `bis_standards`, etc.): public SELECT; INSERT/UPDATE/DELETE restricted to `service_role`
+- `bookmarks` and `search_history`: authenticated users see only their own rows
+- `feedback`: insert-only for `anon` and `authenticated` roles
+
+---
+
+## Getting Started
+
+**Prerequisites:** Node.js ≥ 18, npm ≥ 9.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+# Clone
+git clone https://github.com/nellimanaswini-max/BIS-COMPLIANCE-HUB.git
+cd BIS-COMPLIANCE-HUB
+
+# Install dependencies
+npm install --legacy-peer-deps
+
+# Copy the environment variable template and fill in your Supabase credentials
+cp .env.example .env
+
+# Start the development server
 npm run dev
 ```
+
+The app runs at **http://localhost:8080**.
+
+If Supabase credentials are absent or the database is unreachable, every page falls back gracefully to the sample data in `src/data/bis.ts`. No page will be blank.
+
+---
+
+## Environment Variables
+
+Copy `.env.example` to `.env` and fill in the values from **Supabase Dashboard → Project Settings → API**.
+
+```env
+# Project URL — e.g. https://xyzxyzxyz.supabase.co
+VITE_SUPABASE_URL=https://your-project-id.supabase.co
+SUPABASE_URL=https://your-project-id.supabase.co
+
+# Anon / publishable key — safe to expose in browser code
+VITE_SUPABASE_PUBLISHABLE_KEY=your-anon-key
+SUPABASE_PUBLISHABLE_KEY=your-anon-key
+
+# Service role key — server-side only, never in VITE_ prefixed variables
+# SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+```
+
+**Never commit `.env` to version control.** The `.gitignore` excludes it.
+
+---
+
+## Running Migrations
+
+Migrations are plain SQL files. Run them in the **Supabase SQL Editor** (project → SQL Editor → New query) in numeric order:
+
+```
+0000_create_feedback.sql
+0001_create_core_tables.sql
+0002_indexes_and_rls.sql
+0003_seed_demo_data.sql
+0004_phase3_improvements.sql
+0005_verified_bis_data.sql
+```
+
+Each file is idempotent (`IF NOT EXISTS`, `ON CONFLICT DO NOTHING`) — safe to re-run.
+
+After running all migrations, verify row counts using the verification query at the bottom of `0003_seed_demo_data.sql`.
+
+---
+
+## Pages and Modules
+
+| Route | Page | Supabase tables used |
+|---|---|---|
+| `/` | Home / Landing | — (static) |
+| `/dashboard` | Dashboard | `products`, `bis_standards`, `testing_requirements`, `laboratories` (counts) |
+| `/search` | Product Search | `products`, `bis_standards`, `testing_requirements` |
+| `/standards` | Explore BIS Standards | `products`, `bis_standards` |
+| `/products/:id` | Product Detail | `products`, `bis_standards`, `testing_requirements` |
+| `/testing` | Testing Requirements | `products`, `bis_standards`, `testing_requirements` |
+| `/certification` | Certification Assistant | `products`, `bis_standards`, `certification_requirements`, `required_documents` |
+| `/checklist` | Document Checklist | `required_documents` |
+| `/labs` | Laboratory Finder | `laboratories`, `laboratory_categories` |
+| `/compare` | Product Comparison | `products`, `bis_standards` |
+| `/feedback` | Feedback | `feedback` (write-only) |
+
+---
+
+## Data and Verification Policy
+
+- All 11 products and 11 BIS standards in the database are sourced from official BIS Product Manuals (PDF) published at [bis.gov.in](https://www.bis.gov.in/).
+- 10 of 11 standards carry `verification_status = 'verified'`; IS 694:2010 is `'pending'` pending gazette reference confirmation.
+- 44 testing requirement rows and 17 document checklist rows are marked `verification_status = 'verified'`.
+- 8 laboratory records are `is_demo = true` with placeholder addresses. Real lab data must be sourced from the [BIS LIMS portal](https://lims.bis.gov.in/).
+- Records sourced from `src/data/bis.ts` (static fallback) are always shown with an orange "Demo data" badge.
+- Records from the verified database are shown with a green "BIS reference" or "Verified BIS source" badge.
+- No compliance information is invented. Missing fields are shown as "Not available", never inferred.
+
+---
+
+## Development Scripts
+
+Verification scripts in `scripts/` require only Node.js and read credentials from `.env`:
+
+```sh
+# Check live row counts for all tables
+node scripts/check-db.mjs
+
+# Full post-insertion database verification (foreign keys, RLS, join chains)
+node scripts/verify-db.mjs
+
+# Phase 4 — Product Search & BIS Standards integration tests
+node scripts/test-search-standards.mjs
+
+# Phase 4 — Testing, Certification & Document Checklist tests
+node scripts/test-testing-cert-docs.mjs
+
+# Phase 4 — Labs, Bookmarks, Compare & Dashboard tests
+node scripts/test-labs-compare-dashboard.mjs
+```
+
+---
+
+## Available npm Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server at http://localhost:8080 |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build locally |
+| `npm run lint` | Run ESLint |
+| `npm run format` | Run Prettier |
+| `npm test` | Run Vitest (single pass) |
+
+---
+
+## Disclaimer
+
+> This platform is an informational assistance tool and is not an official BIS portal. Users must verify the latest standards, compulsory certification requirements, testing procedures and recognised laboratory details through official BIS sources before making any compliance decisions.
+>
+> Official BIS website: [bis.gov.in](https://www.bis.gov.in/)  
+> Official BIS certification portal: [manakonline.in](https://www.manakonline.in/)  
+> BIS laboratory directory: [lims.bis.gov.in](https://lims.bis.gov.in/)
