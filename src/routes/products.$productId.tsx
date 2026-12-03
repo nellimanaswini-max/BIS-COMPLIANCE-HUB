@@ -1,7 +1,7 @@
 import { createFileRoute, Link, type ErrorComponentProps } from "@tanstack/react-router";
 import { ArrowRight, Package } from "lucide-react";
 import { useEffect } from "react";
-import { GuidanceNotice, OfficialLink, RecordBadge, VerifyBadge } from "@/components/badges";
+import { GuidanceNotice, OfficialLink, RecordBadge, VerifiedBadge, VerifyBadge } from "@/components/badges";
 import { BookmarkButton } from "@/components/bookmark-button";
 import { DownloadSummaryButton } from "@/components/download-summary-button";
 import { container, PageHeader } from "@/components/page-header";
@@ -32,7 +32,7 @@ function ProductNotFound() {
   return (
     <div className={`${container} py-16 text-center`}>
       <h1 className="text-2xl font-bold">Product not found</h1>
-      <p className="mt-2 text-muted-foreground">This product is not in the demo database.</p>
+      <p className="mt-2 text-muted-foreground">This product is not in the database.</p>
       <Button asChild className="mt-6">
         <Link to="/search">Back to search</Link>
       </Button>
@@ -71,7 +71,7 @@ function ProductPage() {
     <>
       <PageHeader icon={Package} title={p.name} description={`${categoryName(p.categoryId)} · ${p.summary}`}>
         <div className="flex flex-wrap items-center gap-2 text-foreground">
-          <RecordBadge sampleOnly={Boolean(p.sampleOnly)} />
+          <RecordBadge sampleOnly={Boolean(p.sampleOnly)} isDemo={p.isDemo} />
           <BookmarkButton productId={p.id} standardNumber={p.standard.number} />
           <DownloadSummaryButton product={p} />
           <Button asChild variant="secondary" size="sm">
@@ -87,7 +87,7 @@ function ProductPage() {
           <p><span className="font-medium">Status:</span> {p.standard.status}</p>
           <p><span className="font-medium">Last updated:</span> {p.standard.lastUpdated}</p>
           <p><span className="font-medium">Source / reference:</span> <OfficialLink href={p.standard.referenceUrl}>{p.standard.referenceLabel}</OfficialLink></p>
-          <VerifyBadge />
+          {p.standard.verified ? <VerifiedBadge /> : <VerifyBadge />}
         </Card>
         <Card title="Certification applicability">
           <p className="font-medium">Indicative: {p.certification.indicative}</p>

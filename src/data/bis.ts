@@ -31,12 +31,15 @@ export type Standard = {
   title: string;
   description: string;
   appliesTo: string;
-  /** Status and last-updated are not verified in this prototype. */
   status: string;
   lastUpdated: string;
   referenceUrl: string;
   referenceLabel: string;
-  verified: false;
+  /**
+   * false  → demo / sample data, not confirmed against official BIS source.
+   * true   → confirmed against an official BIS source; lastUpdated holds the date.
+   */
+  verified: boolean;
 };
 
 export type Product = {
@@ -56,6 +59,18 @@ export type Product = {
   tests: TestRequirement[];
   /** Set when the backend is connected but does not have this product: sample data only. */
   sampleOnly?: true;
+  /**
+   * true  → record comes from the demo seed (is_demo = true in DB), or from src/data/bis.ts.
+   * false → record is a verified, production-quality DB row (is_demo = false).
+   * Absent (undefined) → treat as demo (conservative default).
+   */
+  isDemo?: boolean;
+  /**
+   * The UUID of the primary bis_standards row in Supabase.
+   * Present only when the product was loaded from the database.
+   * Used to look up certification_requirements and required_documents.
+   */
+  standardId?: string | undefined;
 };
 
 const UNVERIFIED_STATUS = "Not verified (demo record)";

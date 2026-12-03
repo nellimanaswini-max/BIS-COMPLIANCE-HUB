@@ -8,6 +8,41 @@
       "when": 1795756568817,
       "tag": "0000_create_feedback",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795756568900,
+      "tag": "0001_create_core_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795756568910,
+      "tag": "0002_indexes_and_rls",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795756568920,
+      "tag": "0003_seed_demo_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795756568930,
+      "tag": "0004_phase3_improvements",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795756568940,
+      "tag": "0005_verified_bis_data",
+      "breakpoints": true
     }
   ]
 }

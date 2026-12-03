@@ -1,7 +1,8 @@
-import { ExternalLink, FlaskConical, ShieldAlert } from "lucide-react";
+import { CheckCircle, ExternalLink, FlaskConical, ShieldAlert, ShieldCheck } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
+/** Orange pill — shown on demo / sample records. */
 export function DemoBadge({ label = "Demo data", className }: { label?: string; className?: string }) {
   return (
     <span
@@ -18,11 +19,35 @@ export function DemoBadge({ label = "Demo data", className }: { label?: string; 
 
 export const SAMPLE_ONLY_LABEL = "Sample data – not verified BIS information";
 
-/** Demo badge for a product; says so plainly when the record exists only in the sample data. */
-export function RecordBadge({ sampleOnly }: { sampleOnly: boolean }) {
-  return sampleOnly ? <DemoBadge label={SAMPLE_ONLY_LABEL} /> : <DemoBadge />;
+/**
+ * Shows a green "BIS reference" badge when the product comes from the verified
+ * database (isDemo = false), an orange "Sample data" badge when sampleOnly, or
+ * a plain "Demo data" badge otherwise.
+ */
+export function RecordBadge({
+  sampleOnly,
+  isDemo,
+}: {
+  sampleOnly: boolean;
+  isDemo?: boolean | undefined;
+}) {
+  if (sampleOnly) return <DemoBadge label={SAMPLE_ONLY_LABEL} />;
+  if (isDemo === false) {
+    return (
+      <span className="inline-flex items-center gap-1 rounded-full bg-success/15 px-2.5 py-0.5 text-xs font-semibold text-success">
+        <CheckCircle className="size-3" aria-hidden="true" />
+        BIS reference
+      </span>
+    );
+  }
+  return <DemoBadge />;
 }
 
+/**
+ * Orange border pill — warns that the standard has not yet been confirmed
+ * against an authoritative BIS source.
+ * Only render this when standard.verified === false.
+ */
 export function VerifyBadge({ className }: { className?: string }) {
   return (
     <span
@@ -33,6 +58,33 @@ export function VerifyBadge({ className }: { className?: string }) {
     >
       <ShieldAlert className="size-3" aria-hidden="true" />
       Needs official verification
+    </span>
+  );
+}
+
+/**
+ * Green border pill — shown when verification_status = 'verified' in the DB.
+ */
+export function VerifiedBadge({ className }: { className?: string }) {
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center gap-1 rounded-full border border-success/40 bg-success/10 px-2.5 py-0.5 text-xs font-medium text-success",
+        className,
+      )}
+    >
+      <ShieldCheck className="size-3" aria-hidden="true" />
+      Verified BIS source
+    </span>
+  );
+}
+
+/** Green pill — shown on live database statistics. */
+export function VerifiedStatBadge({ label = "Live data" }: { label?: string }) {
+  return (
+    <span className="inline-flex items-center gap-1 rounded-full bg-success/15 px-2.5 py-0.5 text-xs font-semibold text-success">
+      <CheckCircle className="size-3" aria-hidden="true" />
+      {label}
     </span>
   );
 }
